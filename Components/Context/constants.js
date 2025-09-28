@@ -1,0 +1,5 @@
+   //  0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0
+   import ChatAppJson from "./ChatApp.json";
+   export const ChatAppAddress = "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0";
+
+   export const ChatAppABI = ChatAppJson.abi;
